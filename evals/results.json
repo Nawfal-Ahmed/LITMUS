@@ -1,0 +1,56 @@
+[
+  {
+    "mode": "dense",
+    "questions": 36,
+    "judged": 12,
+    "hit_rate_at_5": 0.9444,
+    "hit_rate_by_category": {
+      "architecture": 1.0,
+      "identifier": 1.0,
+      "semantic": 0.833
+    },
+    "avg_retrieval_ms": 23.7,
+    "avg_total_ms": 2415.2,
+    "avg_cost_usd": 0.000349,
+    "faithfulness": 0.9875,
+    "answer_relevancy": 1.0,
+    "context_precision": 0.8625,
+    "context_recall": 0.9583
+  },
+  {
+    "mode": "hybrid",
+    "questions": 36,
+    "judged": 12,
+    "hit_rate_at_5": 0.9722,
+    "hit_rate_by_category": {
+      "architecture": 1.0,
+      "identifier": 1.0,
+      "semantic": 0.917
+    },
+    "avg_retrieval_ms": 46.0,
+    "avg_total_ms": 2961.3,
+    "avg_cost_usd": 0.000354,
+    "faithfulness": 0.9583,
+    "answer_relevancy": 1.0,
+    "context_precision": 0.7667,
+    "context_recall": 0.9667
+  },
+  {
+    "mode": "hybrid_rerank",
+    "questions": 36,
+    "judged": 12,
+    "hit_rate_at_5": 0.9444,
+    "hit_rate_by_category": {
+      "architecture": 1.0,
+      "identifier": 1.0,
+      "semantic": 0.833
+    },
+    "avg_retrieval_ms": 1554.0,
+    "avg_total_ms": 4899.9,
+    "avg_cost_usd": 0.000339,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0,
+    "context_precision": 0.875,
+    "context_recall": 1.0
+  }
+]

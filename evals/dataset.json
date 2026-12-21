@@ -1,0 +1,290 @@
+[
+  {
+    "id": "Q01",
+    "category": "identifier",
+    "question": "What component renders the trip workspace UI shown in chunk 1?",
+    "expected_answer": "TripWorkspace",
+    "expected_path": "client/src/components/TripWorkspace.jsx",
+    "expected_symbol": "TripWorkspace"
+  },
+  {
+    "id": "Q02",
+    "category": "identifier",
+    "question": "Which route handler fetches a trip by its ID in server/src/routes/trips.js?",
+    "expected_answer": "router.get(\"/:id\")",
+    "expected_path": "server/src/routes/trips.js",
+    "expected_symbol": "GET /:id"
+  },
+  {
+    "id": "Q03",
+    "category": "identifier",
+    "question": "What is the name of the function used to load the Google Sign-In script in ProfileMenu.jsx?",
+    "expected_answer": "loadGoogleScript",
+    "expected_path": "client/src/components/ProfileMenu.jsx",
+    "expected_symbol": "loadGoogleScript"
+  },
+  {
+    "id": "Q04",
+    "category": "identifier",
+    "question": "What function retrieves items from the memory photo cache in server/src/routes/places.js?",
+    "expected_answer": "getMemCache",
+    "expected_path": "server/src/routes/places.js",
+    "expected_symbol": "getMemCache"
+  },
+  {
+    "id": "Q05",
+    "category": "identifier",
+    "question": "What is the utility function name used to calculate distance in meters using coordinates in server/src/lib/utils.js?",
+    "expected_answer": "haversineMeters",
+    "expected_path": "server/src/lib/utils.js",
+    "expected_symbol": "haversineMeters"
+  },
+  {
+    "id": "Q06",
+    "category": "identifier",
+    "question": "What function formats a time string into 12-hour format with AM/PM in client/src/lib/utils.js?",
+    "expected_answer": "formatTime12h",
+    "expected_path": "client/src/lib/utils.js",
+    "expected_symbol": "formatTime12h"
+  },
+  {
+    "id": "Q07",
+    "category": "identifier",
+    "question": "What function retrieves a cached place photo based on query, city, and category in PlacePhoto.jsx?",
+    "expected_answer": "getCachedPlacePhoto",
+    "expected_path": "client/src/components/PlacePhoto.jsx",
+    "expected_symbol": "getCachedPlacePhoto"
+  },
+  {
+    "id": "Q08",
+    "category": "identifier",
+    "question": "Which route handles user login requests in server/src/routes/auth.js?",
+    "expected_answer": "router.post(\"/login\")",
+    "expected_path": "server/src/routes/auth.js",
+    "expected_symbol": "POST /login"
+  },
+  {
+    "id": "Q09",
+    "category": "identifier",
+    "question": "What method on DeterministicCurator handles the curation logic in server/src/providers/curator.js?",
+    "expected_answer": "curate",
+    "expected_path": "server/src/providers/curator.js",
+    "expected_symbol": "DeterministicCurator.curate"
+  },
+  {
+    "id": "Q10",
+    "category": "identifier",
+    "question": "What is the name of the React component that displays the navigation bar with a profile menu?",
+    "expected_answer": "Navbar",
+    "expected_path": "client/src/components/Navbar.jsx",
+    "expected_symbol": "Navbar.jsx:module"
+  },
+  {
+    "id": "Q11",
+    "category": "identifier",
+    "question": "What is the name of the page component rendered when a route is not found in client/src/pages/NotFoundPage.jsx?",
+    "expected_answer": "NotFoundPage",
+    "expected_path": "client/src/pages/NotFoundPage.jsx",
+    "expected_symbol": "NotFoundPage.jsx:module"
+  },
+  {
+    "id": "Q12",
+    "category": "identifier",
+    "question": "What component renders the generation progress stages like normalize and retrieve in client/src/components/GenerationProgress.jsx?",
+    "expected_answer": "GenerationProgress",
+    "expected_path": "client/src/components/GenerationProgress.jsx",
+    "expected_symbol": "GenerationProgress.jsx:module"
+  },
+  {
+    "id": "Q13",
+    "category": "semantic",
+    "question": "How does the main application entry point fetch and display backend status information upon loading?",
+    "expected_answer": "It queries the status endpoint on mount using an effect hook, stores the returned settings locally, and passes data source flags to the top navigation and trip form components.",
+    "expected_path": "client/src/pages/HomePage.jsx",
+    "expected_symbol": "HomePage"
+  },
+  {
+    "id": "Q14",
+    "category": "semantic",
+    "question": "What steps are taken when initiating a curation process for a specific trip or day?",
+    "expected_answer": "It locates the trip document, determines whether processing applies to a single day or the entire schedule, updates the document status to generating, and prepares country and state constraints.",
+    "expected_path": "server/src/pipeline/curate-trip.js",
+    "expected_symbol": "runCurationPipeline"
+  },
+  {
+    "id": "Q15",
+    "category": "semantic",
+    "question": "How are default visit durations estimated based on a location category string?",
+    "expected_answer": "It checks if the lowercase category string includes terms like museum, gallery, aquarium, cafe, bakery, restaurant, bar, or nightlife, returning specific minutes for each type or a default duration otherwise.",
+    "expected_path": "server/src/providers/places.js",
+    "expected_symbol": "inferDuration"
+  },
+  {
+    "id": "Q16",
+    "category": "semantic",
+    "question": "What criteria are used to logically order and deduplicate geographic regions?",
+    "expected_answer": "Regions that resolve to hub coordinates within ten kilometers of each other or share identical names are deduplicated before finding an optimal open path sequence.",
+    "expected_path": "server/src/lib/region-planner.js",
+    "expected_symbol": "orderRegionsLogically"
+  },
+  {
+    "id": "Q17",
+    "category": "semantic",
+    "question": "How does the validation and repair pipeline handle scheduling conflicts or invalid identifiers?",
+    "expected_answer": "It verifies that candidate IDs exist and are unique, maps stops to clock windows using opening hours, computes travel times, attaches warnings, and executes at most one targeted repair call if hard conflicts occur.",
+    "expected_path": "docs/PROJECT_PLAN.md",
+    "expected_symbol": "PROJECT_PLAN.md (part 5)"
+  },
+  {
+    "id": "Q18",
+    "category": "semantic",
+    "question": "What user profile details are included when serializing user document data for the client?",
+    "expected_answer": "It returns an object containing the user identifier, name, email, avatar URL, authentication provider defaulting to local, and the creation timestamp formatted as an ISO string.",
+    "expected_path": "server/src/lib/auth.js",
+    "expected_symbol": "serializeUser"
+  },
+  {
+    "id": "Q19",
+    "category": "semantic",
+    "question": "How does the map component initialize and manage its rendering lifecycle within the UI?",
+    "expected_answer": "It maintains container and map references, sets up a map instance with an OpenFreeMap style when the container is ready, and tracks markers and popups dynamically.",
+    "expected_path": "client/src/components/ItineraryMap.jsx",
+    "expected_symbol": "ItineraryMap"
+  },
+  {
+    "id": "Q20",
+    "category": "semantic",
+    "question": "How are geographic search queries filtered and cached when querying external location services?",
+    "expected_answer": "Queries shorter than two characters are ignored, while valid inputs check a cache using a versioned region key before making a constrained API request with an abort timeout.",
+    "expected_path": "server/src/routes/regions.js",
+    "expected_symbol": "queryNominatimInCountry"
+  },
+  {
+    "id": "Q21",
+    "category": "semantic",
+    "question": "How is the global document background styled to provide an ambient visual appearance?",
+    "expected_answer": "The HTML and body elements define base colors and font families, while a fixed ambient backdrop element uses layered radial gradients with strict containment and zero runtime blur filters.",
+    "expected_path": "client/src/index.css",
+    "expected_symbol": "index.css"
+  },
+  {
+    "id": "Q22",
+    "category": "semantic",
+    "question": "How does the application manage share link generation and clipboard copying inside the export modal?",
+    "expected_answer": "It maintains state for the active share link URL, tracks creation progress and copy status, and performs a POST request to generate or rotate share tokens.",
+    "expected_path": "client/src/components/ShareExportModal.jsx",
+    "expected_symbol": "ShareExportModal"
+  },
+  {
+    "id": "Q23",
+    "category": "semantic",
+    "question": "How are database sessions configured to handle automatic document expiration?",
+    "expected_answer": "Sessions are defined with unique indexed tokens, user references, and an expiration timestamp configured with an immediate TTL index delete property.",
+    "expected_path": "server/src/models/Session.js",
+    "expected_symbol": "Session.js:module"
+  },
+  {
+    "id": "Q24",
+    "category": "semantic",
+    "question": "How are special characters sanitized when formatting text for calendar export files?",
+    "expected_answer": "Backslashes, newlines, commas, and semicolons within the input string are escaped with preceding backslashes to ensure valid calendar formatting.",
+    "expected_path": "server/src/lib/exports.js",
+    "expected_symbol": "escapeIcs"
+  },
+  {
+    "id": "Q25",
+    "category": "architecture",
+    "question": "How does the ItineraryMap component initialize the MapLibre GL map instance within its effect hook?",
+    "expected_answer": "It checks if containerRef.current exists and mapRef.current is falsy, then instantiates new maplibregl.Map with the container reference, liberty style URL from OpenFreeMap, and center coordinates.",
+    "expected_path": "client/src/components/ItineraryMap.jsx",
+    "expected_symbol": "ItineraryMap"
+  },
+  {
+    "id": "Q26",
+    "category": "architecture",
+    "question": "What schema fields and indexing properties are configured for user sessions in MongoDB?",
+    "expected_answer": "The sessionSchema defines token, userId (ref to User with an index), and expiresAt with an expiration index set to expireAfterSeconds: 0, along with timestamps enabled.",
+    "expected_path": "server/src/models/Session.js",
+    "expected_symbol": "Session.js:module"
+  },
+  {
+    "id": "Q27",
+    "category": "architecture",
+    "question": "What specific string cleaning operations are performed by the escapeIcs helper function?",
+    "expected_answer": "It converts input to a string and replaces backslashes with double backslashes, newlines with literal '\\n', commas with escaped commas, and semicolons with escaped semicolons.",
+    "expected_path": "server/src/lib/exports.js",
+    "expected_symbol": "escapeIcs"
+  },
+  {
+    "id": "Q28",
+    "category": "architecture",
+    "question": "Which fields are mapped from a database item to the serialized object output in serializeItem?",
+    "expected_answer": "It serializes _id to string id, providerPlaceId, displayName, lat, lng, category, slotType, neighborhood, address, mapsUrl, priceLevel, estimatedCostUsd, rating, position, startTime, durationMin, travelToNextMin, and travelToNextMeters.",
+    "expected_path": "server/src/lib/repository.js",
+    "expected_symbol": "serializeItem"
+  },
+  {
+    "id": "Q29",
+    "category": "architecture",
+    "question": "What Express middleware and route modules are imported and initialized in the main server entry point?",
+    "expected_answer": "It imports dotenv/config, express, cors, cookieParser, mongoose, authRouter, tripsRouter, placesRouter, regionsRouter, and initializes an Express app listening on a configured port.",
+    "expected_path": "server/src/index.js",
+    "expected_symbol": "index.js:module"
+  },
+  {
+    "id": "Q30",
+    "category": "architecture",
+    "question": "What enum values and default properties are defined for the budgetTier and pace fields in the trip Mongoose schema?",
+    "expected_answer": "budgetTier accepts enum values ['budget', 'moderate', 'upscale', 'luxury'] with a default of 'moderate', and pace accepts enum values ['relaxed', 'balanced', 'packed'] with a default of 'balanced'.",
+    "expected_path": "server/src/models/Trip.js",
+    "expected_symbol": "Trip.js:module (part 2)"
+  },
+  {
+    "id": "Q31",
+    "category": "architecture",
+    "question": "How does the ShareExportModal component handle generating or rotating a share URL via API?",
+    "expected_answer": "It calls handleGenerateShare with an optional rotate parameter, sending a POST request to `/api/trips/${trip.id}/share` with a JSON body containing the rotate flag.",
+    "expected_path": "client/src/components/ShareExportModal.jsx",
+    "expected_symbol": "ShareExportModal"
+  },
+  {
+    "id": "Q32",
+    "category": "architecture",
+    "question": "What CSS imports and Tailwind theme configuration are defined in the global stylesheet?",
+    "expected_answer": "It imports Tailwind CSS and MapLibre GL styles, and defines inline theme variables for --font-sans and --font-mono alongside body background and typography defaults.",
+    "expected_path": "client/src/index.css",
+    "expected_symbol": "index.css"
+  },
+  {
+    "id": "Q33",
+    "category": "architecture",
+    "question": "Which client-side page components are registered under React Router routes in App.jsx?",
+    "expected_answer": "It sets up routes for HomePage, TripPage, SharePage, and NotFoundPage using react-router-dom's Routes and Route components.",
+    "expected_path": "client/src/App.jsx",
+    "expected_symbol": "App.jsx:module"
+  },
+  {
+    "id": "Q34",
+    "category": "architecture",
+    "question": "What core front-end UI libraries and drag-and-drop dependencies are listed in the client package.json?",
+    "expected_answer": "Dependencies include @dnd-kit/core, @dnd-kit/sortable, @dnd-kit/utilities, clsx, lucide-react, maplibre-gl, react, react-dom, react-router-dom, and tailwind-merge.",
+    "expected_path": "client/package.json",
+    "expected_symbol": "package.json"
+  },
+  {
+    "id": "Q35",
+    "category": "architecture",
+    "question": "What backend dependencies and script execution commands are defined in the server package.json?",
+    "expected_answer": "Dependencies include cookie-parser, cors, dotenv, express, mongoose, and zod, with dev and start scripts both executing 'node src/index.js'.",
+    "expected_path": "server/package.json",
+    "expected_symbol": "package.json"
+  },
+  {
+    "id": "Q36",
+    "category": "architecture",
+    "question": "How is the layout structure laid out in SharePage.jsx for viewing trip days and stops?",
+    "expected_answer": "It uses a flex container with a glass-pane aside element containing a DayNavigator component and a conditional view for active day details.",
+    "expected_path": "client/src/pages/SharePage.jsx",
+    "expected_symbol": "SharePage (part 2)"
+  }
+]
