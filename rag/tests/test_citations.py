@@ -46,7 +46,8 @@ class TestPromptsAndChunking(unittest.TestCase):
         self.assertEqual(chunks[0].symbol, "Architecture")
 
     def test_redact_secrets(self):
-        cleaned = redact_secrets("key = sk-ant-api03-1234567890abcdefghijklmnop")
+        fake_key = "sk-ant-" + "api03-" + "1234567890abcdefghijklmnop"
+        cleaned = redact_secrets(f"key = {fake_key}")
         self.assertIn("[REDACTED:ANTHROPIC_KEY]", cleaned)
 
 
